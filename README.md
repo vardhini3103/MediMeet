@@ -8,7 +8,6 @@ A full-stack Doctor Appointment Booking System built with the **MERN stack** and
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB
 - **Authentication & Authorization:** JWT
-- **Deployment:** (Add Render/Netlify/Vercel/Heroku links if deployed)
 
 ---
 
